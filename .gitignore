@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw DeepRacer model binaries
+*.pb
+*.ckpt*
+coach_checkpoint
+model.tar.gz
+
+# Raw logs with AWS identifiers
+*.log
+leaderboard-*.txt
+
+# Local outputs
+outputs/
+reports/
+exports/
+
+# IDE / OS
+../.idea/
+.vscode/
+.DS_Store
+Thumbs.db

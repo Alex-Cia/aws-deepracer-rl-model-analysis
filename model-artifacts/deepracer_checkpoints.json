@@ -1,0 +1,1 @@
+{"best_checkpoint": {"name": "28_Step-158218.ckpt", "avg_eval_metric": 100, "time_stamp": 14312.952}, "last_checkpoint": {"name": "34_Step-217496.ckpt", "avg_eval_metric": 67.1791513586905, "time_stamp": 20273.462}}
