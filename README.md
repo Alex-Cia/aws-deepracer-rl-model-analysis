@@ -10,7 +10,7 @@ The video below shows an evaluation run from the analysed AWS DeepRacer model.
 
 ![iteration_34_evaluation_preview.gif](assets/iteration_34_evaluation_preview.gif)
 
-🎥 [Watch full evaluation video](videos/iteration_34_evaluation_camera_45degree.mp4))
+🎥 [Watch full evaluation video](videos/iteration_34_evaluation_camera_45degree.mp4)
 
 ---
 
